@@ -12,13 +12,4 @@
 ![](https://streak-stats.demolab.com/?user=s2hruti5&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=s2hruti5&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=s2hruti5&icon=6&color=6)](https://visitcount.itsvg.in)
-
-
-
-
-
-
-
-
+<!-- Proudly created by Shruti Gholap -->
